@@ -1,0 +1,9 @@
+DALMANUTA PROJETOS E INTERIORES
+Abra Manual.pdf para escolher a aplicação. Painel.png resume a direção visual.
+
+01-Marca • assinatura-cor.svg é a matriz vetorial aprovada, com o D integrado e o espaçamento intermediário. Os SVG abrem no Inkscape e no Figma. A versão vertical é uma alternativa para áreas estreitas. Use os PNG transparentes em apresentações.
+02-Redes • importe os PPTX no Canva ou abra no PowerPoint. Edite as caixas de texto. A arte de fundo fica agrupada em uma imagem. Exporte em PNG nas medidas do manual ou use os PNG fornecidos. Confira a comparação com o PDF, pois a importação pode substituir a fonte. Publique o carrossel em ordem de 01 a 05. Acrescente o link de WhatsApp no editor de stories.
+03-Documentos • duplique o PPTX antes de preencher. Troque os campos entre colchetes, insira vistas sobre as áreas azuis e remova as instruções. Exporte em PDF. O carimbo é uma referência gráfica em tamanho real para montar a família de legenda no Revit. Vincule os campos aos parâmetros do projeto e confira o registro profissional. O cartão é um modelo no formato de corte. Combine sangria e prova de cor com a gráfica.
+04-Digital • personalize o HTML de e-mail, abra no navegador e copie a assinatura para o cliente de e-mail. Se o cliente bloquear a imagem incorporada, insira assinatura-azul.png pelo editor. Teste o envio. Use favicon.ico no navegador, apple-touch-icon.png no celular e compartilhamento.png como imagem social do site.
+05-Grafismos • arquivos SVG para compor novas peças. O padrão pode ser repetido nas duas direções.
+06-Fontes • instale Plus Jakarta Sans antes de editar os PPTX. Licença incluída. A palavra Dalmanuta é desenho próprio e está em curvas.

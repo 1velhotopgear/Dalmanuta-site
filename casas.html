@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projeto de Casa Online Sob Medida — Preço Fixo | Dalmanuta</title>
+  <meta name="description" content="Projeto de casa online sob medida para o seu terreno, com estudo em 3D, pranchas em PDF e DWG e RRT de projeto. Preço fixo a partir de R$ 1.999." />
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <link rel="icon" href="assets/marca/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="assets/marca/apple-touch-icon.png" />
+  <meta property="og:title" content="Projeto de Casa Online Sob Medida — Dalmanuta" />
+  <meta property="og:description" content="Preço de projeto pronto de catálogo, mas desenhado do zero para o seu lote, com 3D, DWG e RRT." />
+  <meta property="og:image" content="assets/marca/compartilhamento.png" />
+  <link rel="stylesheet" href="css/estilos.css" />
+</head>
+<body data-nav="casas" data-pagina="Projeto de Casa">
+
+  <header class="site-header" id="site-header"></header>
+
+  <main>
+    <section class="secao secao-areia" style="padding-bottom: 56px;">
+      <div class="container calc-grid">
+        <div>
+          <span class="etiqueta-secao">Casa térrea ou sobrado · Brasil todo</span>
+          <h1>Projeto da sua casa sob medida, pelo preço de uma planta pronta.</h1>
+          <p style="font-size: 1.12rem;">
+            Desenhamos sua casa do zero para as medidas, o sol e os recuos do seu terreno — com estudo em 3D, arquivos DWG para seu engenheiro e RRT de projeto inclusa.
+          </p>
+          <div class="hero-botoes" style="margin-top: 22px;">
+            <a href="#calculadora-casa" class="btn btn-primario">Calcular minha casa</a>
+            <a href="#" data-wa="Oi! Quero saber mais sobre o pacote de Projeto de Casa sob medida da Dalmanuta." class="btn btn-secundario">Tirar dúvida no WhatsApp</a>
+          </div>
+        </div>
+        <div style="position:relative; border-radius:var(--raio-lg); overflow:hidden; box-shadow:var(--sombra-elevada); border:2px solid var(--branco);">
+          <img src="assets/imagens/casa-galileia-3d.webp" alt="Estudo em 3D de casa térrea brasileira projetada sob medida" width="760" height="428" />
+          <span class="selo-3d">Estudo em 3D</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- PACOTES E CALCULADORA -->
+    <section class="secao">
+      <div class="container">
+        <span class="etiqueta-secao">Faixas de área construída</span>
+        <h2>Tabela transparente para casas</h2>
+        <p class="subtitulo-secao">
+          Sem surpresas nem orçamento demorado. Escolha sua faixa e veja quanto custa incluir os interiores de todos os cômodos junto com a casa:
+        </p>
+
+        <div class="grade-pacotes" id="grade-pacotes-casa"></div>
+
+        <div class="calculadora-caixa" id="calculadora-casa">
+          <div class="calc-grid">
+            <div>
+              <span class="etiqueta-secao">Simulador de Casa</span>
+              <h3>Qual será a área aproximada da sua casa?</h3>
+              <div class="faixas-botoes">
+                <button type="button" class="btn-faixa" data-faixa-btn="ate-100" data-area-alvo="85">Até 100 m²</button>
+                <button type="button" class="btn-faixa ativo" data-faixa-btn="100-a-200" data-area-alvo="155">100 a 200 m²</button>
+                <button type="button" class="btn-faixa" data-faixa-btn="200-a-300" data-area-alvo="245">200 a 300 m²</button>
+                <button type="button" class="btn-faixa" data-faixa-btn="acima-300" data-area-alvo="325">Acima de 300 m²</button>
+              </div>
+              <div style="display:flex; justify-content:space-between; margin-bottom:6px; font-size:0.92rem;">
+                <label for="calc-slider-area" style="font-weight:600;">Metragem estimada:</label>
+                <strong id="calc-area-lida" class="tabular" style="color:var(--lago);">155 m²</strong>
+              </div>
+              <input type="range" id="calc-slider-area" class="slider-area" min="45" max="330" step="5" value="155" />
+
+              <label class="toggle-interiores" for="calc-chk-interiores">
+                <div>
+                  <strong style="display:block; color:var(--lago);">Adicionar interiores de todos os ambientes</strong>
+                  <span style="font-size:0.86rem; color:var(--grafite-suave);">Muito mais econômico do que contratar ambiente por ambiente depois</span>
+                </div>
+                <input type="checkbox" id="calc-chk-interiores" checked />
+              </label>
+            </div>
+
+            <div class="calc-resultado">
+              <div style="font-size: 0.82rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--nevoa);">Total fixo</div>
+              <div id="calc-res-faixa" style="font-size: 1.1rem; font-weight: 700; margin-top: 6px;"></div>
+              <div id="calc-res-valor" class="valor-total tabular"></div>
+              <p id="calc-res-detalhe" style="font-size: 0.9rem; color: var(--espuma); opacity: 0.92; margin-bottom: 20px;"></p>
+              <a href="#" id="calc-res-cta" target="_blank" rel="noopener" class="btn btn-sol btn-bloco">Fechar pacote no WhatsApp</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPARATIVO CLARO -->
+    <section class="secao secao-nevoa">
+      <div class="container">
+        <span class="etiqueta-secao">Por que vale a pena</span>
+        <h2>Planta pronta de internet vs. Dalmanuta</h2>
+        <p class="subtitulo-secao">
+          Comprar uma planta pronta parece barato, mas não considera a posição do sol, o desnível nem os recuos do seu lote.
+        </p>
+
+        <div class="tabela-ambientes-wrap">
+          <table class="tabela-ambientes">
+            <thead>
+              <tr>
+                <th>O que comparar</th>
+                <th>Planta pronta de catálogo</th>
+                <th>Dalmanuta (Sob Medida)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Adaptação ao seu terreno e sol</strong></td>
+                <td>Genérica — pode deixar quartos quentes e escuros</td>
+                <td><strong>Desenhada para as medidas e orientação solar do seu lote</strong></td>
+              </tr>
+              <tr>
+                <td><strong>Conversa e ajustes</strong></td>
+                <td>Você baixa um arquivo fechado sem tirar dúvidas</td>
+                <td><strong>Apresentação em vídeo + estudo 3D + rodadas de ajuste</strong></td>
+              </tr>
+              <tr>
+                <td><strong>Responsabilidade técnica</strong></td>
+                <td>Muitas vezes sem documento técnico no seu nome</td>
+                <td><strong>Inclui RRT de projeto emitida no CAU</strong></td>
+              </tr>
+              <tr>
+                <td><strong>Interiores da casa toda</strong></td>
+                <td>Cobrado separado ou inexistente</td>
+                <td><strong>Adicional fixo a partir de + R$ 499 para todos os ambientes</strong></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- RAIO-X DA ENTREGA DA CASA -->
+    <section class="secao">
+      <div class="container">
+        <span class="etiqueta-secao">Pranchas técnicas + 3D</span>
+        <h2>Inspecione a entrega da casa em camadas</h2>
+        <div class="raiox-wrapper" id="raiox-interativo" data-cena-inicial="casa" style="margin-top:24px;">
+          <div class="raiox-palco" id="raiox-palco">
+            <img id="raiox-img-3d" src="assets/imagens/casa-galileia-3d.webp" alt="Estudo em 3D da casa" width="1280" height="720" />
+            <img id="raiox-img-cad" class="raiox-camada-prancha" src="assets/imagens/casa-galileia-prancha.webp" alt="Prancha técnica cotada" width="1280" height="720" />
+            <div class="raiox-divisor"><div class="raiox-pegador">↔</div></div>
+            <span class="raiox-etiqueta esq" id="raiox-etq-esq">Prancha Técnica (PDF + DWG)</span>
+            <span class="raiox-etiqueta dir" id="raiox-etq-dir">Estudo em 3D</span>
+            <div id="raiox-hotspots"></div>
+            <input type="range" class="raiox-input" id="raiox-slider" min="4" max="96" value="48" aria-label="Arrastar entre prancha técnica e estudo em 3D" />
+          </div>
+          <div class="raiox-detalhe-barra">
+            <div>
+              <strong id="raiox-info-titulo" style="color:var(--lago); display:block;"></strong>
+              <span id="raiox-info-texto"></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="caixa-escopo-claro" style="margin-top: 36px;">
+          <div>
+            <h3 style="margin-bottom: 8px;">Importante sobre prefeitura e obra</h3>
+            <p style="margin:0;">
+              Não fazemos o protocolo na prefeitura nem a direção presencial da obra. Você recebe o projeto completo com <strong>RRT de projeto</strong>, arquivos abertos em <strong>DWG</strong> e um guia prático para o engenheiro ou profissional da sua cidade aprovar no município e construir.
+            </p>
+          </div>
+          <div>
+            <a href="modelos.html" class="btn btn-primario btn-bloco">Ver casas-modelo de referência</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+  <script src="js/dados-site.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

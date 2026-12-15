@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Como Funciona o Projeto 100% Online — Dalmanuta Projetos e Interiores</title>
+  <meta name="description" content="Entenda passo a passo como funciona contratar o projeto da sua casa e interiores 100% online com a Dalmanuta: briefing, estudo 3D em vídeo, DWG, RRT e prefeitura." />
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <link rel="icon" href="assets/marca/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="assets/marca/apple-touch-icon.png" />
+  <meta property="og:title" content="Como Funciona Projetar Online — Dalmanuta" />
+  <meta property="og:description" content="Do briefing pelo celular até o estudo em 3D, arquivos DWG e RRT de projeto." />
+  <meta property="og:image" content="assets/marca/compartilhamento.png" />
+  <link rel="stylesheet" href="css/estilos.css" />
+</head>
+<body data-nav="como-funciona" data-pagina="Como Funciona">
+
+  <header class="site-header" id="site-header"></header>
+
+  <main>
+    <section class="secao secao-areia" style="padding-bottom: 52px;">
+      <div class="container" style="max-width: 840px;">
+        <span class="etiqueta-secao">Sem mistério e sem jargão técnico</span>
+        <h1>Como projetamos sua casa à distância com total segurança.</h1>
+        <p style="font-size: 1.12rem; margin-bottom: 0;">
+          Explicamos abaixo cada etapa do atendimento online, o que é a RRT, quais arquivos você recebe e como funciona a parte da prefeitura na sua cidade.
+        </p>
+      </div>
+    </section>
+
+    <!-- 5 ETAPAS DETALHADAS -->
+    <section class="secao">
+      <div class="container">
+        <span class="etiqueta-secao">Do primeiro clique à entrega</span>
+        <h2>As 5 etapas do seu projeto</h2>
+
+        <div class="grade-passos" style="margin-top: 28px;">
+          <div class="cartao-passo">
+            <div class="icone-circulo"><img src="assets/icones/casa.svg" alt="" width="30" height="30" /></div>
+            <h3>1. Pacote e pedido</h3>
+            <p style="font-size:0.93rem;">Você vê o preço fixo na calculadora e chama no WhatsApp. Confirmamos o escopo, o cronograma da sua faixa e as formas de pagamento.</p>
+          </div>
+          <div class="cartao-passo">
+            <div class="icone-circulo"><img src="assets/icones/conversa.svg" alt="" width="30" height="30" /></div>
+            <h3>2. Briefing online</h3>
+            <p style="font-size:0.93rem;">Você preenche nosso formulário guiado com medidas do lote ou cômodo, fotos, regras do município/condomínio e fotos do que gosta.</p>
+          </div>
+          <div class="cartao-passo">
+            <div class="icone-circulo"><img src="assets/icones/chamada.svg" alt="" width="30" height="30" /></div>
+            <h3>3. Estudo 3D e vídeo</h3>
+            <p style="font-size:0.93rem;">Desenhamos a proposta e fazemos uma chamada de vídeo mostrando a planta e o estudo em 3D para você enxergar cada espaço com clareza.</p>
+          </div>
+          <div class="cartao-passo">
+            <div class="icone-circulo"><img src="assets/icones/interiores.svg" alt="" width="30" height="30" /></div>
+            <h3>4. Ajustes alinhados</h3>
+            <p style="font-size:0.93rem;">Ajustamos o que você apontar dentro das rodadas combinadas antes de partir para o detalhamento técnico final das pranchas.</p>
+          </div>
+          <div class="cartao-passo">
+            <div class="icone-circulo"><img src="assets/icones/entrega.svg" alt="" width="30" height="30" /></div>
+            <h3>5. Arquivos + RRT</h3>
+            <p style="font-size:0.93rem;">Entregamos o caderno completo em PDF, os arquivos abertos em DWG, vistas 3D, lista de compras (nos interiores) e a RRT de projeto.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MAQUETE INTERATIVA EM 3 CAMADAS -->
+    <section class="secao secao-nevoa">
+      <div class="container">
+        <span class="etiqueta-secao">Inspeção interativa</span>
+        <h2>Entenda as 3 camadas técnicas do projeto</h2>
+        <p class="subtitulo-secao">
+          Use o controle abaixo para separar a cobertura, os interiores em 3D e a planta técnica em DWG:
+        </p>
+
+        <div class="maquete-grid">
+          <div>
+            <div class="maquete-palco" id="maquete-palco">
+              <img src="assets/imagens/camada-1-planta-cad.webp" alt="Planta técnica DWG" class="maquete-camada c1" data-clique-camada="1" width="620" height="349" />
+              <img src="assets/imagens/camada-2-interiores-3d.webp" alt="Maquete 3D mobiliada" class="maquete-camada c2" data-clique-camada="2" width="620" height="349" />
+              <img src="assets/imagens/camada-3-cobertura-3d.webp" alt="Cobertura e fachada 3D" class="maquete-camada c3" data-clique-camada="3" width="620" height="349" />
+              <span class="selo-3d">Estudo em 3D</span>
+            </div>
+            <div style="display:flex; align-items:center; gap:14px; margin-top:14px; background:var(--branco); padding:12px 18px; border-radius:var(--raio-pilula);">
+              <label for="maquete-slider-explodir" style="font-size:0.86rem; font-weight:700; color:var(--lago); white-space:nowrap;">Separar camadas:</label>
+              <input type="range" id="maquete-slider-explodir" class="slider-area" min="0" max="100" value="75" />
+            </div>
+          </div>
+
+          <div>
+            <button type="button" class="cartao-camada-ctrl ativo" data-foco-camada="todas">
+              <strong style="color:var(--lago); display:block;">Todas as camadas integradas</strong>
+              <span style="font-size:0.88rem; color:var(--grafite-suave);">Cobertura, paredes, móveis e pontos pensados juntos desde o primeiro traço.</span>
+            </button>
+            <button type="button" class="cartao-camada-ctrl" data-foco-camada="3">
+              <strong style="color:var(--lago); display:block;">Cobertura e Volumetria Externa</strong>
+              <span style="font-size:0.88rem; color:var(--grafite-suave);">Planta de cobertura, caimentos, beirais, reservatório e fachadas cotadas.</span>
+            </button>
+            <button type="button" class="cartao-camada-ctrl" data-foco-camada="2">
+              <strong style="color:var(--lago); display:block;">Layout, Circulação e Marcenaria 3D</strong>
+              <span style="font-size:0.88rem; color:var(--grafite-suave);">Você vê onde cada móvel fica antes de erguer um único tijolo.</span>
+            </button>
+            <button type="button" class="cartao-camada-ctrl" data-foco-camada="1">
+              <strong style="color:var(--lago); display:block;">Pranchas PDF + DWG Aberto</strong>
+              <span style="font-size:0.88rem; color:var(--grafite-suave);">Arquivo DWG editável para o engenheiro da sua cidade calcular estrutura e aprovar na prefeitura.</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RRT, PRAZOS E PREFEITURA EXPLICADOS SEM LETRAS MIÚDAS -->
+    <section class="secao">
+      <div class="container">
+        <div class="grade-pacotes">
+          <div class="cartao-pacote">
+            <div>
+              <div class="icone-circulo"><img src="assets/icones/projeto.svg" alt="" width="28" height="28" /></div>
+              <h3>O que é a RRT inclusa?</h3>
+              <p style="font-size:0.95rem;">
+                A <strong>RRT (Registro de Responsabilidade Técnica)</strong> é o documento oficial do CAU que comprova quem é o responsável técnico pelo projeto da sua casa. Ela já está incluída em todos os nossos pacotes residenciais.
+              </p>
+            </div>
+          </div>
+
+          <div class="cartao-pacote destaque">
+            <div>
+              <div class="icone-circulo" style="background:var(--branco);"><img src="assets/icones/casa.svg" alt="" width="28" height="28" /></div>
+              <h3>E a aprovação na prefeitura?</h3>
+              <p style="font-size:0.95rem;">
+                <strong>A aprovação municipal fica fora do nosso pacote</strong> e é feita por um engenheiro ou profissional da sua cidade. Entregamos o DWG aberto, a RRT de projeto e um guia passo a passo para ele protocolar rápido e sem retrabalho.
+              </p>
+            </div>
+          </div>
+
+          <div class="cartao-pacote">
+            <div>
+              <div class="icone-circulo"><img src="assets/icones/conversa.svg" alt="" width="28" height="28" /></div>
+              <h3>Prazos, revisões e garantia</h3>
+              <p style="font-size:0.95rem;">
+                Antes de você pagar, nossa equipe confirma por escrito o cronograma por etapa e as rodadas de revisão do seu pacote. Além disso, você conta com o direito legal de desistência em 7 dias corridos (Art. 49 do CDC).
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div style="text-align:center; margin-top: 20px;">
+          <a href="index.html#pacotes" class="btn btn-primario">Simular meu pacote agora</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+  <script src="js/dados-site.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dalmanuta Projetos e Interiores — Projeto de Casa Online com Preço Fixo</title>
+  <meta name="description" content="Projeto da sua casa e interiores 100% online, sob medida, com preço fixo a partir de R$ 1.999 e RRT de projeto para qualquer cidade do Brasil." />
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <link rel="icon" href="assets/marca/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="assets/marca/apple-touch-icon.png" />
+  <meta property="og:title" content="Dalmanuta Projetos e Interiores — Preço Fixo e 100% Online" />
+  <meta property="og:description" content="Casa e interiores sob medida, com estudo em 3D, PDF, DWG e RRT de projeto para qualquer cidade do Brasil." />
+  <meta property="og:image" content="assets/marca/compartilhamento.png" />
+  <meta property="og:type" content="website" />
+  <link rel="preload" href="assets/fontes/PlusJakartaSans.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="css/estilos.css" />
+
+  <!-- Dados estruturados SEO: Organização, Catálogo de Preços e FAQ -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "Dalmanuta Projetos e Interiores",
+        "url": "https://dalmanuta.com.br",
+        "logo": "https://dalmanuta.com.br/assets/marca/assinatura-cor.svg",
+        "areaServed": "BR"
+      },
+      {
+        "@type": "Service",
+        "name": "Projeto Residencial e de Interiores Online",
+        "provider": { "@type": "Organization", "name": "Dalmanuta Projetos e Interiores" },
+        "areaServed": "BR",
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Pacotes de Projeto com Preço Fixo",
+          "itemListElement": [
+            { "@type": "Offer", "name": "Projeto de Casa até 100 m²", "price": "1999.00", "priceCurrency": "BRL" },
+            { "@type": "Offer", "name": "Projeto de Casa de 100 m² a 200 m²", "price": "2499.00", "priceCurrency": "BRL" },
+            { "@type": "Offer", "name": "Projeto de Casa de 200 m² a 300 m²", "price": "3499.00", "priceCurrency": "BRL" },
+            { "@type": "Offer", "name": "Projeto de Interiores até 25 m²", "price": "249.00", "priceCurrency": "BRL" }
+          ]
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-nav="inicio" data-pagina="Início">
+
+  <header class="site-header" id="site-header"></header>
+
+  <main>
+    <!-- 1. TOPO / HERO INTERATIVO EM 5 CAMADAS PARALLAX -->
+    <section class="hero-margem">
+      <div class="container hero-grid">
+        <div class="hero-texto">
+          <div class="hero-preco-destaque tabular">Preço aberto na tela · Atendimento em todo o Brasil</div>
+          <h1>Projeto da sua casa online, com preço fixo a partir de R$ 1.999.</h1>
+          <p class="hero-subtitulo">
+            Casa e interiores sob medida, com RRT de projeto, estudo em 3D e arquivos abertos em DWG para qualquer cidade do Brasil.
+          </p>
+          <div class="hero-botoes">
+            <a href="#pacotes" class="btn btn-primario" id="hero-btn-pacotes">Ver pacotes</a>
+            <a href="#" data-wa="Oi! Quero projetar minha casa ou ambiente com a Dalmanuta e gostaria de tirar uma dúvida rápida." class="btn btn-secundario" id="hero-btn-wa">Falar no WhatsApp</a>
+          </div>
+          <div class="hero-selos">
+            <span>✓ Feito sob medida para o seu lote</span>
+            <span>✓ RRT de projeto inclusa</span>
+            <span>✓ Interiores a partir de R$ 199/amb.</span>
+          </div>
+        </div>
+
+        <!-- Palco Visual em 5 Camadas Interativas -->
+        <div class="hero-palco-camadas" id="hero-palco-camadas" aria-label="Ilustração interativa em camadas de uma casa brasileira às margens do lago">
+          <span class="hero-legenda-camada">Ilustração conceitual · Mova o cursor</span>
+          <div class="hero-sol" aria-hidden="true"></div>
+          <div class="hero-colina-fundo" aria-hidden="true"></div>
+          <img src="assets/imagens/hero-margem-camada.webp" alt="Casa térrea brasileira na margem com vista para a água" class="hero-casa-camada" width="760" height="428" />
+          <svg class="hero-onda-ceu" viewBox="0 0 1000 180" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M0 74C240 8 520 132 760 66C870 36 945 48 1000 64V180H0Z" fill="#46A5E1" opacity="0.88" />
+          </svg>
+          <svg class="hero-onda-lago" viewBox="0 0 1000 160" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M0 58C290 124 610 -6 1000 62V160H0Z" fill="#1F4E6B" />
+            <path d="M120 96Q230 72 350 88M630 82Q740 98 860 76" stroke="#E9DCC4" stroke-width="4" stroke-linecap="round" fill="none" opacity="0.7" />
+          </svg>
+        </div>
+      </div>
+
+      <div class="hero-barra-base">
+        <div class="container hero-barra-itens">
+          <div><strong>Preço de catálogo, feito sob medida</strong>Desenhado do zero para o seu terreno</div>
+          <div><strong>Tudo 100% online</strong>Vídeo, 3D e WhatsApp de onde você estiver</div>
+          <div><strong>Arquivos abertos DWG + PDF</strong>Prontos para seu engenheiro e marcenaria</div>
+          <div><strong>Com RRT de projeto</strong>Responsabilidade técnica registrada no CAU</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. PACOTES DE CASA + CALCULADORA INTERATIVA DE METRAGEM -->
+    <section class="secao" id="pacotes">
+      <div class="container">
+        <span class="etiqueta-secao">Tabela aberta · Sem pedir orçamento</span>
+        <h2>Pacotes para projetar sua casa inteira</h2>
+        <p class="subtitulo-secao">
+          Escolha a faixa de área construída da sua casa. Se quiser resolver todos os ambientes internos de uma vez, basta acrescentar o adicional fixo de interiores.
+        </p>
+
+        <!-- Cartões gerados via dados-site.js -->
+        <div class="grade-pacotes" id="grade-pacotes-casa"></div>
+
+        <!-- Calculadora de Preço ao Vivo -->
+        <div class="calculadora-caixa" id="calculadora-casa">
+          <div class="calc-grid">
+            <div>
+              <span class="etiqueta-secao">Calculadora instantânea</span>
+              <h3 style="margin-bottom: 6px;">Simule o valor exato da sua casa</h3>
+              <p style="font-size: 0.95rem; margin-bottom: 12px;">
+                Toque na faixa ou arraste a área estimada para ver o total na hora:
+              </p>
+
+              <div class="faixas-botoes">
+                <button type="button" class="btn-faixa" data-faixa-btn="ate-100" data-area-alvo="85">Até 100 m²</button>
+                <button type="button" class="btn-faixa ativo" data-faixa-btn="100-a-200" data-area-alvo="155">100 a 200 m²</button>
+                <button type="button" class="btn-faixa" data-faixa-btn="200-a-300" data-area-alvo="245">200 a 300 m²</button>
+                <button type="button" class="btn-faixa" data-faixa-btn="acima-300" data-area-alvo="325">Acima de 300 m²</button>
+              </div>
+
+              <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px; font-size:0.92rem;">
+                <label for="calc-slider-area" style="font-weight:600;">Área aproximada da casa:</label>
+                <strong id="calc-area-lida" class="tabular" style="font-size:1.1rem; color:var(--lago);">155 m²</strong>
+              </div>
+              <input type="range" id="calc-slider-area" class="slider-area" min="45" max="330" step="5" value="155" />
+
+              <label class="toggle-interiores" for="calc-chk-interiores">
+                <div>
+                  <strong style="display:block; color:var(--lago);">Incluir interiores de todos os ambientes</strong>
+                  <span style="font-size:0.86rem; color:var(--grafite-suave);">Layout, marcenaria detalhada, pontos, 3D interno e lista de compras da casa toda</span>
+                </div>
+                <input type="checkbox" id="calc-chk-interiores" checked />
+              </label>
+            </div>
+
+            <div class="calc-resultado">
+              <div style="font-size: 0.82rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--nevoa);">Resumo do seu pacote</div>
+              <div id="calc-res-faixa" style="font-size: 1.1rem; font-weight: 700; margin-top: 6px;">Casa de 100 a 200 m² + Interiores completos</div>
+              <div id="calc-res-valor" class="valor-total tabular">R$ 3.198</div>
+              <p id="calc-res-detalhe" style="font-size: 0.9rem; color: var(--espuma); opacity: 0.92; margin-bottom: 20px;"></p>
+              <a href="#" id="calc-res-cta" target="_blank" rel="noopener" class="btn btn-sol btn-bloco">Fechar pacote no WhatsApp</a>
+              <div style="text-align:center; margin-top: 10px; font-size: 0.8rem; color: var(--nevoa);">
+                Já fechou seu pacote? <a href="briefing.html" style="color: var(--branco); text-decoration: underline; font-weight: 700;">Preencher briefing do projeto →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. AMBIENTES AVULSOS (TABELA SIMPLES + SIMULADOR POR AMBIENTE) -->
+    <section class="secao secao-nevoa" id="ambientes">
+      <div class="container">
+        <span class="etiqueta-secao">Vai reformar ou mobiliar?</span>
+        <h2>Interiores por ambiente separado</h2>
+        <p class="subtitulo-secao">
+          Já tem a casa construída e quer planejar só a cozinha, a sala ou os quartos? Contrate apenas os ambientes que precisa, com desconto automático acima de 3 ambientes.
+        </p>
+
+        <div class="calc-grid">
+          <div class="tabela-ambientes-wrap">
+            <table class="tabela-ambientes">
+              <thead>
+                <tr>
+                  <th>Tamanho do ambiente</th>
+                  <th>1 a 3 ambientes</th>
+                  <th>Acima de 3 ambientes</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    <strong style="color:var(--lago);">Até 25 m²</strong>
+                    <div style="font-size:0.86rem; color:var(--grafite-suave);">Ex.: cozinha, quarto, suíte, banheiro, home office</div>
+                  </td>
+                  <td class="tabular" style="font-weight:700; font-size:1.15rem; color:var(--lago);">R$ 249 <span style="font-size:0.8rem; font-weight:500;">/amb.</span></td>
+                  <td class="tabular" style="font-weight:800; font-size:1.15rem; color:var(--lago);">R$ 199 <span style="font-size:0.8rem; font-weight:500;">/amb.</span></td>
+                </tr>
+                <tr>
+                  <td>
+                    <strong style="color:var(--lago);">De 25 m² a 50 m²</strong>
+                    <div style="font-size:0.86rem; color:var(--grafite-suave);">Ex.: sala e cozinha integradas, área gourmet ampla</div>
+                  </td>
+                  <td class="tabular" style="font-weight:700; font-size:1.15rem; color:var(--lago);">R$ 349 <span style="font-size:0.8rem; font-weight:500;">/amb.</span></td>
+                  <td class="tabular" style="font-weight:800; font-size:1.15rem; color:var(--lago);">R$ 299 <span style="font-size:0.8rem; font-weight:500;">/amb.</span></td>
+                </tr>
+                <tr>
+                  <td>
+                    <strong style="color:var(--lago);">Acima de 50 m²</strong>
+                    <div style="font-size:0.86rem; color:var(--grafite-suave);">Salões amplos ou pavimentos totalmente integrados</div>
+                  </td>
+                  <td colspan="2">
+                    <a href="#" data-wa="Oi! Tenho um ambiente com mais de 50 m² e gostaria de consultar o valor fixo do projeto de interiores." class="btn btn-secundario" style="padding:8px 16px; font-size:0.86rem;">Consultar no WhatsApp</a>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Mini-Simulador de Ambientes -->
+          <div class="cartao-pacote" id="simulador-ambientes" style="margin:0;">
+            <div>
+              <h3 style="font-size:1.25rem; margin-bottom:12px;">Monte seus ambientes</h3>
+              <div style="display:flex; align-items:center; justify-content:space-between; padding:10px 0; border-bottom:1px solid var(--areia);">
+                <div>
+                  <strong style="color:var(--lago);">Ambientes até 25 m²</strong>
+                  <div style="font-size:0.82rem; color:var(--grafite-suave);">R$ 249 (ou R$ 199 em 4+)</div>
+                </div>
+                <div style="display:flex; align-items:center; gap:10px;">
+                  <button type="button" data-amb-acao="menos-25" aria-label="Remover ambiente até 25 m²" class="btn-faixa" style="width:36px; height:36px; padding:0;">−</button>
+                  <strong id="qtd-amb-25" class="tabular" style="min-width:20px; text-align:center;">1</strong>
+                  <button type="button" data-amb-acao="mais-25" aria-label="Adicionar ambiente até 25 m²" class="btn-faixa" style="width:36px; height:36px; padding:0;">+</button>
+                </div>
+              </div>
+
+              <div style="display:flex; align-items:center; justify-content:space-between; padding:12px 0; border-bottom:1px solid var(--areia);">
+                <div>
+                  <strong style="color:var(--lago);">Ambientes de 25 a 50 m²</strong>
+                  <div style="font-size:0.82rem; color:var(--grafite-suave);">R$ 349 (ou R$ 299 em 4+)</div>
+                </div>
+                <div style="display:flex; align-items:center; gap:10px;">
+                  <button type="button" data-amb-acao="menos-50" aria-label="Remover ambiente de 25 a 50 m²" class="btn-faixa" style="width:36px; height:36px; padding:0;">−</button>
+                  <strong id="qtd-amb-50" class="tabular" style="min-width:20px; text-align:center;">0</strong>
+                  <button type="button" data-amb-acao="mais-50" aria-label="Adicionar ambiente de 25 a 50 m²" class="btn-faixa" style="width:36px; height:36px; padding:0;">+</button>
+                </div>
+              </div>
+
+              <label style="display:flex; align-items:center; gap:8px; margin:12px 0; font-size:0.88rem; cursor:pointer;">
+                <input type="checkbox" id="chk-amb-maior50" style="width:18px; height:18px; accent-color:var(--lago);" />
+                <span>Tenho um ambiente com mais de 50 m²</span>
+              </label>
+
+              <div style="background:var(--espuma); padding:14px; border-radius:var(--raio-sm); margin:12px 0;">
+                <div style="font-size:0.8rem; font-weight:700; color:var(--grafite-suave);">TOTAL DOS AMBIENTES</div>
+                <div id="amb-valor-total" class="tabular" style="font-size:1.85rem; font-weight:800; color:var(--lago);">R$ 249</div>
+                <div id="amb-texto-resumo" style="font-size:0.84rem; color:var(--grafite-suave); margin-top:4px;"></div>
+              </div>
+            </div>
+            <a href="#" id="amb-btn-wa" target="_blank" rel="noopener" class="btn btn-primario btn-bloco">Fechar estes ambientes no WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. COMO FUNCIONA -->
+    <section class="secao" id="como-funciona">
+      <div class="container">
+        <span class="etiqueta-secao">Simples, direto e acompanhado</span>
+        <h2>Como funciona projetar 100% online</h2>
+        <p class="subtitulo-secao">
+          Você não precisa morar em uma capital nem entender de planta baixa. Conduzimos cada etapa com conversa clara e visualização em 3D.
+        </p>
+
+        <div class="grade-passos">
+          <div class="cartao-passo">
+            <div class="icone-circulo"><img src="assets/icones/casa.svg" alt="" width="30" height="30" /></div>
+            <div class="etiqueta-secao" style="font-size:0.74rem;">Passo 01</div>
+            <h3 style="font-size:1.12rem;">Escolha do pacote</h3>
+            <p style="font-size:0.92rem; margin:0;">Você simula o preço fixo na tela e confirma seu pedido com nossa equipe pelo WhatsApp, com cronograma alinhado antes de pagar.</p>
+          </div>
+          <div class="cartao-passo">
+            <div class="icone-circulo"><img src="assets/icones/conversa.svg" alt="" width="30" height="30" /></div>
+            <div class="etiqueta-secao" style="font-size:0.74rem;">Passo 02</div>
+            <h3 style="font-size:1.12rem;">Briefing guiado</h3>
+            <p style="font-size:0.92rem; margin:0;">Você preenche nosso formulário simples pelo celular enviando as medidas do lote ou ambiente, fotos, rotina da família e referências.</p>
+          </div>
+          <div class="cartao-passo">
+            <div class="icone-circulo"><img src="assets/icones/chamada.svg" alt="" width="30" height="30" /></div>
+            <div class="etiqueta-secao" style="font-size:0.74rem;">Passo 03</div>
+            <h3 style="font-size:1.12rem;">Estudo 3D e vídeo</h3>
+            <p style="font-size:0.92rem; margin:0;">Apresentamos a planta e o estudo em 3D em chamada de vídeo para você caminhar pelos espaços e entender tamanhos e luz natural.</p>
+          </div>
+          <div class="cartao-passo">
+            <div class="icone-circulo"><img src="assets/icones/interiores.svg" alt="" width="30" height="30" /></div>
+            <div class="etiqueta-secao" style="font-size:0.74rem;">Passo 04</div>
+            <h3 style="font-size:1.12rem;">Ajustes finos</h3>
+            <p style="font-size:0.92rem; margin:0;">Refinamos layout, fachada e materiais conforme suas observações dentro das rodadas combinadas até a casa ficar com a sua cara.</p>
+          </div>
+          <div class="cartao-passo">
+            <div class="icone-circulo"><img src="assets/icones/entrega.svg" alt="" width="30" height="30" /></div>
+            <div class="etiqueta-secao" style="font-size:0.74rem;">Passo 05</div>
+            <h3 style="font-size:1.12rem;">Entrega completa</h3>
+            <p style="font-size:0.92rem; margin:0;">Você recebe o caderno em PDF, os arquivos abertos em DWG, imagens 3D, lista de compras (nos interiores) e a RRT de projeto.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. O QUE VOCÊ RECEBE (MAQUETE EXPLODIDA EM 3 CAMADAS + RAIO-X PRANCHA ↔ 3D) -->
+    <section class="secao secao-areia" id="entregas">
+      <div class="container">
+        <span class="etiqueta-secao">Explore as camadas da entrega</span>
+        <h2>O que você recebe em mãos</h2>
+        <p class="subtitulo-secao">
+          Interaja com as camadas abaixo para ver como transformamos o desenho técnico cotado em um projeto fácil de enxergar e seguro de construir.
+        </p>
+
+        <!-- Parte A: Maquete Explodida em 3 Camadas Transparentes -->
+        <div class="maquete-grid" style="margin-bottom: 48px;">
+          <div>
+            <div class="maquete-palco" id="maquete-palco" aria-label="Maquete interativa explodida em 3 camadas do projeto">
+              <img src="assets/imagens/camada-1-planta-cad.webp" alt="Camada 1: Planta técnica cotada em DWG e PDF" class="maquete-camada c1" data-clique-camada="1" width="620" height="349" loading="lazy" />
+              <img src="assets/imagens/camada-2-interiores-3d.webp" alt="Camada 2: Maquete 3D com layout interno e marcenaria" class="maquete-camada c2" data-clique-camada="2" width="620" height="349" loading="lazy" />
+              <img src="assets/imagens/camada-3-cobertura-3d.webp" alt="Camada 3: Cobertura, beirais e volumetria externa" class="maquete-camada c3" data-clique-camada="3" width="620" height="349" loading="lazy" />
+              <span class="selo-3d">Estudo em 3D · Clique nas camadas</span>
+            </div>
+            <div style="display:flex; align-items:center; gap:14px; margin-top:14px; background:var(--espuma); padding:12px 18px; border-radius:var(--raio-pilula);">
+              <label for="maquete-slider-explodir" style="font-size:0.86rem; font-weight:700; color:var(--lago); white-space:nowrap;">Separar camadas:</label>
+              <input type="range" id="maquete-slider-explodir" class="slider-area" min="0" max="100" value="72" />
+            </div>
+          </div>
+
+          <div>
+            <button type="button" class="cartao-camada-ctrl ativo" data-foco-camada="todas">
+              <strong style="color:var(--lago); display:block;">Visão completa das 3 camadas</strong>
+              <span style="font-size:0.88rem; color:var(--grafite-suave);">Todas as disciplinas conversam entre si para evitar quebras e retrabalho na obra.</span>
+            </button>
+            <button type="button" class="cartao-camada-ctrl" data-foco-camada="3">
+              <strong style="color:var(--lago); display:block;">Camada 03 · Cobertura, Fachadas e Implantação</strong>
+              <span style="font-size:0.88rem; color:var(--grafite-suave);">Caimentos de telhado, beirais, caixa-d'água protegida, níveis do terreno e insolação.</span>
+            </button>
+            <button type="button" class="cartao-camada-ctrl" data-foco-camada="2">
+              <strong style="color:var(--lago); display:block;">Camada 02 · Estudo em 3D, Layout e Marcenaria</strong>
+              <span style="font-size:0.88rem; color:var(--grafite-suave);">Circulação real, móveis na medida certa, vistas de armários/bancadas e lista de compras.</span>
+            </button>
+            <button type="button" class="cartao-camada-ctrl" data-foco-camada="1">
+              <strong style="color:var(--lago); display:block;">Camada 01 · Pranchas PDF + DWG Aberto + RRT</strong>
+              <span style="font-size:0.88rem; color:var(--grafite-suave);">Cotas, quadro de esquadrias, pontos de elétrica/hidráulica e RRT assinada no CAU.</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Parte B: Raio-X Cortina Dupla Camada (Prancha Técnica ↔ Estudo 3D) -->
+        <div class="raiox-wrapper" id="raiox-interativo" data-cena-inicial="casa">
+          <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; margin-bottom:14px;">
+            <div>
+              <h3 style="margin-bottom:2px;">Raio-X do Projeto: arraste entre a Prancha e o 3D</h3>
+              <p style="font-size:0.9rem; color:var(--grafite-suave); margin:0;">Alterne entre Casa e Interiores ou toque nos pontos amarelos para ver o que entregamos.</p>
+            </div>
+            <div class="raiox-tabs" style="margin-bottom:0;">
+              <button type="button" class="raiox-tab ativo" data-raiox-cena="casa">Projeto da Casa</button>
+              <button type="button" class="raiox-tab" data-raiox-cena="interiores">Marcenaria e Interiores</button>
+            </div>
+          </div>
+
+          <div class="raiox-palco" id="raiox-palco">
+            <img id="raiox-img-3d" src="assets/imagens/casa-galileia-3d.webp" alt="Estudo em 3D da Casa Galileia" width="1280" height="720" />
+            <img id="raiox-img-cad" class="raiox-camada-prancha" src="assets/imagens/casa-galileia-prancha.webp" alt="Prancha técnica CAD da Casa Galileia" width="1280" height="720" />
+            <div class="raiox-divisor"><div class="raiox-pegador">↔</div></div>
+            <span class="raiox-etiqueta esq" id="raiox-etq-esq">Camada 1 · Prancha Técnica (PDF + DWG)</span>
+            <span class="raiox-etiqueta dir" id="raiox-etq-dir">Camada 2 · Estudo em 3D</span>
+            <div id="raiox-hotspots"></div>
+            <input type="range" class="raiox-input" id="raiox-slider" min="4" max="96" value="50" aria-label="Comparar prancha técnica e estudo em 3D" />
+          </div>
+
+          <div class="raiox-detalhe-barra">
+            <div>
+              <strong id="raiox-info-titulo" style="color:var(--lago); display:block;">1. Cobertura e Beirais Cotados</strong>
+              <span id="raiox-info-texto" style="color:var(--grafite);">Inclinação, níveis de cumeeira e proteção das janelas contra chuva e sol forte.</span>
+            </div>
+            <a href="como-funciona.html" class="btn btn-secundario" style="padding:9px 18px; font-size:0.88rem;">Ver lista completa de pranchas</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. O QUE NÃO ESTÁ INCLUSO (TRANSPARÊNCIA TOTAL) -->
+    <section class="secao" id="escopo">
+      <div class="container">
+        <div class="caixa-escopo-claro">
+          <div>
+            <span class="etiqueta-secao">Clareza antes de contratar</span>
+            <h2 style="font-size: clamp(1.45rem, 2.5vw, 2rem); margin-bottom: 10px;">O que não está incluso no pacote</h2>
+            <p style="margin-bottom: 10px;">
+              <strong>Não fazemos a aprovação na prefeitura nem o acompanhamento presencial da obra.</strong> Cada município exige trâmite local e um responsável técnico pela execução física da construção.
+            </p>
+            <p style="margin: 0; color: var(--grafite-suave); font-size: 0.96rem;">
+              Por isso entregamos o projeto completo com <strong>RRT de projeto</strong>, arquivos abertos em <strong>DWG</strong> e um guia prático para o engenheiro ou profissional da sua cidade protocolar na prefeitura, fazer os projetos complementares (estrutural/executivo) e conduzir a obra com economia.
+            </p>
+          </div>
+          <div style="background: var(--espuma); padding: 22px; border-radius: var(--raio-md); border: 1px solid rgba(31,78,107,0.14);">
+            <strong style="color: var(--lago); display: block; margin-bottom: 8px;">Resumo honesto da divisão:</strong>
+            <ul class="lista-check" style="margin-bottom: 0; font-size: 0.9rem;">
+              <li><span><strong>Dalmanuta entrega:</strong> Estudo 3D, plantas cotadas PDF/DWG, interiores/marcenaria (se contratado) e RRT de projeto.</span></li>
+              <li><span><strong>Profissional da sua cidade faz:</strong> Protocolo na prefeitura, cálculo estrutural e direção presencial da obra.</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. MODELOS E PROJETOS -->
+    <section class="secao secao-branca" id="modelos">
+      <div class="container">
+        <div style="display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:16px; margin-bottom:32px;">
+          <div>
+            <span class="etiqueta-secao">Exemplos por faixa de metragem</span>
+            <h2 style="margin-bottom:8px;">Casas e ambientes de referência</h2>
+            <p style="margin:0; color:var(--grafite-suave); max-width:600px;">
+              Veja o padrão das nossas entregas em estudo 3D. Seu projeto será desenhado sob medida para o seu terreno e sua família.
+            </p>
+          </div>
+          <a href="modelos.html" class="btn btn-secundario">Ver todos os modelos →</a>
+        </div>
+
+        <div class="grade-modelos" id="grade-modelos" data-limite="6"></div>
+      </div>
+    </section>
+
+    <!-- 8. POR QUE DALMANUTA -->
+    <section class="secao secao-nevoa" id="por-que-dalmanuta">
+      <div class="container">
+        <div class="calc-grid">
+          <div>
+            <span class="etiqueta-secao">Nossa história</span>
+            <h2>Por que Dalmanuta?</h2>
+            <p style="font-size: 1.08rem; line-height: 1.65;">
+              Dalmanuta é o lugar às margens do Mar da Galileia aonde Jesus foi logo depois de alimentar quatro mil pessoas com sete pães (Marcos 8:10). Dessa história vem a nossa ideia: fazer muito a partir de pouco e levar um bom projeto a quem está longe. Projetamos sua casa e seus interiores online, com preço fixo, em qualquer lugar do Brasil.
+            </p>
+            <a href="sobre.html" class="btn btn-primario" style="margin-top: 8px;">Conhecer a marca e quem assina →</a>
+          </div>
+          <div style="border-radius: var(--raio-lg); overflow: hidden; box-shadow: var(--sombra-suave); border: 2px solid var(--branco);">
+            <img src="assets/imagens/paisagem-margem.webp" alt="Ilustração arquitetônica de uma casa na margem ao amanhecer" loading="lazy" width="680" height="382" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. PERGUNTAS FREQUENTES -->
+    <section class="secao" id="perguntas">
+      <div class="container">
+        <span class="etiqueta-secao">Tire suas dúvidas</span>
+        <h2>Perguntas frequentes</h2>
+        <p class="subtitulo-secao">
+          Respondemos direto ao ponto tudo o que você precisa saber antes de começar seu projeto online.
+        </p>
+
+        <div class="lista-faq" id="lista-faq" data-limite="7"></div>
+
+        <div style="margin-top: 24px;">
+          <a href="faq.html" class="btn btn-secundario">Ver central completa de dúvidas</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- DIVISOR EM ONDA CONTÍNUA OFICIAL (Manual pág. 08) -->
+    <div class="divisor-onda" aria-hidden="true">
+      <svg viewBox="0 0 1000 120" preserveAspectRatio="none">
+        <path d="M0 42C310 -40 660 140 1000 32V120H0Z" fill="#1F4E6B" />
+      </svg>
+    </div>
+
+    <!-- 10. CHAMADA FINAL -->
+    <section class="secao secao-lago" style="padding-top: 32px; padding-bottom: 56px;">
+      <div class="container" style="text-align: center; max-width: 760px;">
+        <span class="etiqueta-secao">Pronto para dar o primeiro passo?</span>
+        <h2>Sua casa bem resolvida, com preço que você conhece antes de começar.</h2>
+        <p style="color: var(--nevoa); font-size: 1.1rem; margin-bottom: 28px;">
+          Simule seu pacote acima ou chame nossa equipe no WhatsApp dizendo a área aproximada do seu terreno ou ambiente.
+        </p>
+        <div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: center;">
+          <a href="#pacotes" class="btn btn-sol">Ver pacotes e preços</a>
+          <a href="#" data-wa="Oi! Quero conversar sobre o projeto da minha casa ou ambiente com a Dalmanuta." class="btn btn-claro">Falar no WhatsApp</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <script src="js/dados-site.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

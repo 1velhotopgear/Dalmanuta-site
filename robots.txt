@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dalmanuta.com.br/sitemap.xml
